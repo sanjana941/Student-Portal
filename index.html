@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Student Portal</h2>
+        <ul>
+            <li class="active">1. Personal Info</li>
+            <li>2. Academic Info</li>
+            <li>3. Create Password</li>
+            <li>4. Math Quiz</li>
+            <li>5. All Done</li>
+        </ul>
+    </div>
+
+    <!-- Form Section -->
+    <div class="form-area">
+
+        <!-- Step 1 -->
+        <div class="step active">
+            <h1>Personal Information</h1>
+            <input type="text" placeholder="First Name" id="fname">
+            <input type="text" placeholder="Last Name" id="lname">
+            <input type="email" placeholder="Email" id="email">
+            <input type="number" placeholder="Age" id="age">
+            <button onclick="nextStep()">Continue</button>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step">
+            <h1>Academic Info</h1>
+            <input type="text" placeholder="Department" id="dept">
+            <input type="text" placeholder="Roll No" id="roll">
+            <input type="text" placeholder="Year" id="year">
+            <button onclick="prevStep()">Back</button>
+            <button onclick="nextStep()">Continue</button>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step">
+            <h1>Create Password</h1>
+            <input type="password" placeholder="Password" id="pass">
+            <input type="password" placeholder="Confirm Password" id="cpass">
+            <button onclick="prevStep()">Back</button>
+            <button onclick="nextStep()">Continue</button>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="step">
+            <h1>Math Quiz</h1>
+            <p>What is 5 + 3 ?</p>
+            <input type="number" id="quiz">
+            <button onclick="prevStep()">Back</button>
+            <button onclick="checkQuiz()">Submit</button>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="step">
+            <h1>🎉 Registration Completed</h1>
+            <p>Your Student ID will be generated.</p>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
